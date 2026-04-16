@@ -15,7 +15,7 @@
 
 ## 開催趣旨
 
-[DBCLS](http://dbcls.rois.ac.jp/) では、ライフサイエンスのデータベース統合についての技術開発を支援・最新技術の情報共有・実務者間での交流を促進するため、これまで14回の[国際版 BioHackathon](http://biohackathon.org/) と15回の国内版バイオハッカソン [BH10.10](https://wiki.lifesciencedb.jp/mw/BH10.10), [BH11.11](https://wiki.lifesciencedb.jp/mw/BH11.11), [BH12.12](https://wiki.lifesciencedb.jp/mw/BH12.12), [BH13.13](https://wiki.lifesciencedb.jp/mw/BH13.13), [BH14.14](https://wiki.lifesciencedb.jp/mw/BH14.14), [BH15.15](https://wiki.lifesciencedb.jp/mw/BH15.15), [BH16.12](https://wiki.lifesciencedb.jp/mw/BH16.12), [BH17.11](https://wiki.lifesciencedb.jp/mw/BH17.11), [BH18.7](https://wiki.lifesciencedb.jp/mw/BH18.7), [BH19.7](https://wiki.lifesciencedb.jp/mw/BH19.7), [BH20.9](https://wiki.lifesciencedb.jp/mw/BH20.9), [BH21.8](https://wiki.lifesciencedb.jp/mw/BH21.8), [BH22.9](https://wiki.lifesciencedb.jp/mw/BH22.9), [BH23.9](https://github.com/dbcls/bh23.9/wiki), [BH24.6](https://github.com/dbcls/bh24.6/wiki)を開催してまいりました。
+[DBCLS](http://dbcls.rois.ac.jp/) では、ライフサイエンスのデータベース統合についての技術開発を支援・最新技術の情報共有・実務者間での交流を促進するため、これまで14回の[国際版 BioHackathon](http://biohackathon.org/) と15回の国内版バイオハッカソン [BH10.10](https://wiki.lifesciencedb.jp/mw/BH10.10), [BH11.11](https://wiki.lifesciencedb.jp/mw/BH11.11), [BH12.12](https://wiki.lifesciencedb.jp/mw/BH12.12), [BH13.13](https://wiki.lifesciencedb.jp/mw/BH13.13), [BH14.14](https://wiki.lifesciencedb.jp/mw/BH14.14), [BH15.15](https://wiki.lifesciencedb.jp/mw/BH15.15), [BH16.12](https://wiki.lifesciencedb.jp/mw/BH16.12), [BH17.11](https://wiki.lifesciencedb.jp/mw/BH17.11), [BH18.7](https://wiki.lifesciencedb.jp/mw/BH18.7), [BH19.7](https://wiki.lifesciencedb.jp/mw/BH19.7), [BH20.9](https://wiki.lifesciencedb.jp/mw/BH20.9), [BH21.8](https://wiki.lifesciencedb.jp/mw/BH21.8), [BH22.9](https://wiki.lifesciencedb.jp/mw/BH22.9), [BH23.9](https://github.com/dbcls/bh23.9/wiki), [BH24.6](https://github.com/dbcls/bh24.6/wiki), [BH25.7](https://github.com/dbcls/bh25.7/wiki)を開催してまいりました。
 
 バイオインフォマティクスにおけるデータベースの利活用は目的も手法も多岐にわたります。このため、国内版バイオハッカソンのテーマについては DBCLS や NBDC の統合化推進プログラムで進められている知識グラフによるデータベース統合に限らず、国内の生命情報学系の研究者間で共にディスカッションやソフトウェア開発が促進できるものであれば全てスコープに入ると考えます。また、民間の方からもぜひ、公共データの社内での活用や情報統合の課題、産学連携で開発・利用できそうな研究課題やソフトウェア技術など、バイオ寄りからインフォ寄りまで議論・開発のネタを自由に持ち込んで頂ければと思います。
 
@@ -28,15 +28,15 @@
 <!-- adminでフォームを昨年度分からコピペ改訂し、responsesからシートを作成、Extensions/Apps Scriptをコピペして改訂 -->
 <!-- Apps Scriptの左アイコンメニューからTriggersを選択、create a new triggerでmailConfirmationがHeadでFrom spreadsheetのOn form submitかつNotify me immediatelyに設定して保存 -->
 
-* BH25.7 参加登録フォーム → https://forms.gle/7obQxYHKyCXDJWM46
-  * 参加登録開始： 5/12 (月)
-  * 参加登録締切： 6/5 (木)
+* BH25.7 参加登録フォーム → 準備中 <!-- https://forms.gle/7obQxYHKyCXDJWM46 -->
+  * 参加登録開始： 4/** (*)
+  * 参加登録締切： 5/31 (日)
   * お申込み確認通知のメールが届かない場合は、下記のオーガナイザー宛に連絡下さい。
 
 宿泊料金（1泊2食税込/入湯税150円別）
-* 7/6(日)〜7/10(木)
-  * シングル 18,000円
-  * ツイン　 12,000円
+* 6/28(日)〜7/2(木)
+  * シングル **,000円
+  * ツイン　 **,000円
 
 宿泊費は現地精算ではなく事前振込になります。お振込の確認をもって参加登録完了となります。
 <!--
@@ -62,53 +62,45 @@
 
 <!-- https://www.google.com/a/cpanel/biohackathon.org/Dashboard から Directory/Groups に行って作成 -->
 お問い合わせ：
-* 質問事項等ありましたら、オーガナイザー bh25.7@biohackathon.org 宛にご相談下さい。
-* 併催の質量分析インフォマティクス・ハッカソンの内容についてのご質問等は ms.bio.info@gmail.com 宛にご相談ください。
+* 質問事項等ありましたら、オーガナイザー bh26.6@biohackathon.org 宛にご相談下さい。
 
 ## プログラム
 
 ブリーフィングやラップアップなどを中心に、いくつかのセッションは Zoom 中継予定です。
 
-* 7/6 (日) 現地入り
-  * 12:30-13:00 受付 （会場）
-    * (<s>午前中も会場は開いていますので荷物を置いたり作業したりして頂けます</s> → やめました、12:30以降に来て下さい)
-  * 13:00-17:00 ワークショップ
-    * DBCLSの活動紹介
-    * [質量分析インフォマティクス研究会](http://ms-bio.info/)
-    * DICP各プロジェクトの紹介
-  * 17:30 送迎バス（福井駅 -> ハッカソン会場）
-  * 19:00 夕食
+* 6/28 (日) 
+  * 未定
 
-* 7/7 (月) ハッカソン
+* 6/29 (月) ハッカソン
   * 7:00-9:00 朝食
-  * 8:00-9:00 受付 （会場内@越前の間）
-  * 9:00-11:00 自己紹介 [https://bit.ly/bh25-7-intro](https://bit.ly/bh25-7-intro)
+  * 8:00-9:00 受付 （会場内@風雅の間）
+  * 9:00-11:00 自己紹介 <!-- [https://bit.ly/bh25-7-intro](https://bit.ly/bh25-7-intro) -->
   * 11:00-13:00 課題出しのためのブリーフィング
-  * 13:00-14:00 昼食（注文者のみお弁当）
+  * 13:00-14:00 昼食
   * 14:00-19:00 ハッカソン
-  * 19:00-21:00 レセプション（懇親会）
+  * 19:00-21:00 夕食
   * 21:00- ハッカソン / ディスカッション
-* 7/8 (火) - 7/10 (木) ハッカソン
+* 6/30 (火) - 7/2 (木) ハッカソン
   * 7:00-9:00 朝食
   * 9:00-13:00 ハッカソン
-  * 13:00-14:00 昼食（注文者のみお弁当(7/9はホテルレストランでカレー)）
+  * 13:00-14:00 昼食
   * 14:00-19:00 ハッカソン
-  * 19:00-20:30(最終入室) 夕食
+  * 19:00-20:30 夕食
   * 20:30- ハッカソン / ディスカッション
-* 7/11 (金) ラップアップ
+* 7/3 (金) ラップアップ
   * 7:00-9:00 朝食
   * 9:00 チェックアウト
   * 9:00-12:00 ラップアップ
     * Zoom
-  * 12:15 送迎バス（ハッカソン会場 -> えちぜん鉄道あわら湯の町駅 -> 芦原温泉駅12:45到着予定）
+  * **:** 送迎バス（未定）
 
 ## 主なテーマ
 
 会期中に検討するテーマです。自由に追記・編集して頂ければと思います。
 
-* 自己紹介ページ → [https://bit.ly/bh25-7-intro](https://bit.ly/bh25-7-intro) 
-* 課題出しページ → [https://bit.ly/bh25-7-plan](https://bit.ly/bh25-7-plan)
-* 成果報告ページ → [https://bit.ly/bh25-7-wrapup](https://bit.ly/bh25-7-wrapup)
+* 自己紹介ページ → <!-- [https://bit.ly/bh25-7-intro](https://bit.ly/bh25-7-intro) -->
+* 課題出しページ → <!-- [https://bit.ly/bh25-7-plan](https://bit.ly/bh25-7-plan) -->
+* 成果報告ページ → <!-- [https://bit.ly/bh25-7-wrapup](https://bit.ly/bh25-7-wrapup) -->
 
 ## その他
 
@@ -128,7 +120,7 @@ Togothon の Slack の #bh25-7 チャンネルで参加者間の情報共有を�
 
 毎年１回、海外のデータベース・バイオインフォマティクスの研究者・開発者を迎えて国際版の BioHackathon を開催しています。(2020, 2021, 2022年度は新型コロナ感染症のため休催）
 
-* http://www.biohackathon.org/ (今年度の[BH25](https://2025.biohackathon.org/)は9月開催予定です）
+* http://www.biohackathon.org/ <!-- (今年度の[BH26](https://2026.biohackathon.org/)は9月開催予定です）-->
 
 また、国際版の BioHackathon 等に関するご案内や議論は下記のメーリングリストで行っております。こちらもぜひご登録ください。
 
