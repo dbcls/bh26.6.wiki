@@ -11,8 +11,6 @@
 * 日時：2026年6月29日(月)〜7月3日(金)
 * 会場：[城島高原ホテル](https://www.kijimakogen-hotel.jp/) 風雅の間（〒874-8666 大分県別府市城島高原１２３ [アクセス](https://www.kijimakogen.jp/access/)）
 
-====== 以下未編集 ======
-
 ## 開催趣旨
 
 [DBCLS](http://dbcls.rois.ac.jp/) では、ライフサイエンスのデータベース統合についての技術開発を支援・最新技術の情報共有・実務者間での交流を促進するため、これまで14回の[国際版 BioHackathon](http://biohackathon.org/) と15回の国内版バイオハッカソン [BH10.10](https://wiki.lifesciencedb.jp/mw/BH10.10), [BH11.11](https://wiki.lifesciencedb.jp/mw/BH11.11), [BH12.12](https://wiki.lifesciencedb.jp/mw/BH12.12), [BH13.13](https://wiki.lifesciencedb.jp/mw/BH13.13), [BH14.14](https://wiki.lifesciencedb.jp/mw/BH14.14), [BH15.15](https://wiki.lifesciencedb.jp/mw/BH15.15), [BH16.12](https://wiki.lifesciencedb.jp/mw/BH16.12), [BH17.11](https://wiki.lifesciencedb.jp/mw/BH17.11), [BH18.7](https://wiki.lifesciencedb.jp/mw/BH18.7), [BH19.7](https://wiki.lifesciencedb.jp/mw/BH19.7), [BH20.9](https://wiki.lifesciencedb.jp/mw/BH20.9), [BH21.8](https://wiki.lifesciencedb.jp/mw/BH21.8), [BH22.9](https://wiki.lifesciencedb.jp/mw/BH22.9), [BH23.9](https://github.com/dbcls/bh23.9/wiki), [BH24.6](https://github.com/dbcls/bh24.6/wiki), [BH25.7](https://github.com/dbcls/bh25.7/wiki)を開催してまいりました。
