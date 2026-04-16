@@ -1,7 +1,7 @@
 # 国内版バイオハッカソン BH26.6
 
 <!-- この Wiki に画像をドラッグ&ドロップすると自動で下記のようにリンクされる -->
-![bh26 6-logo](https://github.com/user-attachments/assets/79374e7c-a480-4cdb-90b8-db28a2bf6996)
+<img width="560" height="240" alt="bh26 6-logo" src="https://github.com/user-attachments/assets/70f2812f-09ae-4d10-bd98-f38340a484e5" />
 
 ## 開催概要
 
