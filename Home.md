@@ -5,7 +5,7 @@
 
 ## 開催概要
 
-2026年6月29日から7月3日にかけて、別府（大分県）にて国内のライフサイエンスデータベースの構築者と利用者向けの技術勉強会として、第16回 国内版バイオハッカソン BH26.6 を開催いたします。
+2026年6月29日から7月3日にかけて、別府（大分県）にて国内のライフサイエンスデータベースの構築者と利用者向けの技術勉強会として、第17回 国内版バイオハッカソン BH26.6 を開催いたします。
 
 * 主催：[ライフサイエンス統合データベースセンター](https://dbcls.rois.ac.jp/) (DBCLS)
 * 日時：2026年6月29日(月)〜7月3日(金)
@@ -13,7 +13,7 @@
 
 ## 開催趣旨
 
-[DBCLS](http://dbcls.rois.ac.jp/) では、ライフサイエンスのデータベース統合についての技術開発を支援・最新技術の情報共有・実務者間での交流を促進するため、これまで14回の[国際版 BioHackathon](http://biohackathon.org/) と15回の国内版バイオハッカソン [BH10.10](https://wiki.lifesciencedb.jp/mw/BH10.10), [BH11.11](https://wiki.lifesciencedb.jp/mw/BH11.11), [BH12.12](https://wiki.lifesciencedb.jp/mw/BH12.12), [BH13.13](https://wiki.lifesciencedb.jp/mw/BH13.13), [BH14.14](https://wiki.lifesciencedb.jp/mw/BH14.14), [BH15.15](https://wiki.lifesciencedb.jp/mw/BH15.15), [BH16.12](https://wiki.lifesciencedb.jp/mw/BH16.12), [BH17.11](https://wiki.lifesciencedb.jp/mw/BH17.11), [BH18.7](https://wiki.lifesciencedb.jp/mw/BH18.7), [BH19.7](https://wiki.lifesciencedb.jp/mw/BH19.7), [BH20.9](https://wiki.lifesciencedb.jp/mw/BH20.9), [BH21.8](https://wiki.lifesciencedb.jp/mw/BH21.8), [BH22.9](https://wiki.lifesciencedb.jp/mw/BH22.9), [BH23.9](https://github.com/dbcls/bh23.9/wiki), [BH24.6](https://github.com/dbcls/bh24.6/wiki), [BH25.7](https://github.com/dbcls/bh25.7/wiki)を開催してまいりました。
+[DBCLS](http://dbcls.rois.ac.jp/) では、ライフサイエンスのデータベース統合についての技術開発を支援・最新技術の情報共有・実務者間での交流を促進するため、これまで15回の[国際版 BioHackathon](http://biohackathon.org/) と16回の国内版バイオハッカソン [BH10.10](https://wiki.lifesciencedb.jp/mw/BH10.10), [BH11.11](https://wiki.lifesciencedb.jp/mw/BH11.11), [BH12.12](https://wiki.lifesciencedb.jp/mw/BH12.12), [BH13.13](https://wiki.lifesciencedb.jp/mw/BH13.13), [BH14.14](https://wiki.lifesciencedb.jp/mw/BH14.14), [BH15.15](https://wiki.lifesciencedb.jp/mw/BH15.15), [BH16.12](https://wiki.lifesciencedb.jp/mw/BH16.12), [BH17.11](https://wiki.lifesciencedb.jp/mw/BH17.11), [BH18.7](https://wiki.lifesciencedb.jp/mw/BH18.7), [BH19.7](https://wiki.lifesciencedb.jp/mw/BH19.7), [BH20.9](https://wiki.lifesciencedb.jp/mw/BH20.9), [BH21.8](https://wiki.lifesciencedb.jp/mw/BH21.8), [BH22.9](https://wiki.lifesciencedb.jp/mw/BH22.9), [BH23.9](https://github.com/dbcls/bh23.9/wiki), [BH24.6](https://github.com/dbcls/bh24.6/wiki), [BH25.7](https://github.com/dbcls/bh25.7/wiki)を開催してまいりました。
 
 バイオインフォマティクスにおけるデータベースの利活用は目的も手法も多岐にわたります。このため、国内版バイオハッカソンのテーマについては DBCLS や NBDC の統合化推進プログラムで進められている知識グラフによるデータベース統合に限らず、国内の生命情報学系の研究者間で共にディスカッションやソフトウェア開発が促進できるものであれば全てスコープに入ると考えます。また、民間の方からもぜひ、公共データの社内での活用や情報統合の課題、産学連携で開発・利用できそうな研究課題やソフトウェア技術など、バイオ寄りからインフォ寄りまで議論・開発のネタを自由に持ち込んで頂ければと思います。
 
@@ -26,7 +26,7 @@
 <!-- adminでフォームを昨年度分からコピペ改訂し、responsesからシートを作成、Extensions/Apps Scriptをコピペして改訂 -->
 <!-- Apps Scriptの左アイコンメニューからTriggersを選択、create a new triggerでmailConfirmationがHeadでFrom spreadsheetのOn form submitかつNotify me immediatelyに設定して保存 -->
 
-* BH25.7 参加登録フォーム → 準備中 <!-- https://forms.gle/7obQxYHKyCXDJWM46 -->
+* BH26.6 参加登録フォーム → 準備中 <!-- https://forms.gle/7obQxYHKyCXDJWM46 -->
   * 参加登録開始： 4/** (*)
   * 参加登録締切： 5/31 (日)
   * お申込み確認通知のメールが届かない場合は、下記のオーガナイザー宛に連絡下さい。
@@ -67,7 +67,7 @@
 ブリーフィングやラップアップなどを中心に、いくつかのセッションは Zoom 中継予定です。
 
 * 6/28 (日) 
-  * 未定
+  * 前泊未定
 
 * 6/29 (月) ハッカソン
   * 7:00-9:00 朝食
