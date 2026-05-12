@@ -27,6 +27,7 @@
 ハッカソンの参加費は無料ですが、会場準備の都合上、下記のページから参加登録をお願いいたします。
 
 <!-- adminでフォームを昨年度分からコピペ改訂し、responsesからシートを作成、Extensions/Apps Scriptをコピペして改訂 -->
+<!-- 必要に応じて、"金額"シートを追加作成 -->
 <!-- Apps Scriptの左アイコンメニューからTriggersを選択、create a new triggerでmailConfirmationがHeadでFrom spreadsheetのOn form submitかつNotify me immediatelyに設定して保存 -->
 
 * BH26.6 参加登録フォーム → 準備中 <!-- https://forms.gle/7obQxYHKyCXDJWM46 -->
