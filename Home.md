@@ -30,9 +30,9 @@
 <!-- 必要に応じて、"金額"シートを追加作成 -->
 <!-- Apps Scriptの左アイコンメニューからTriggersを選択、create a new triggerでmailConfirmationがHeadでFrom spreadsheetのOn form submitかつNotify me immediatelyに設定して保存 -->
 
-* BH26.6 参加登録フォーム → 準備中 <!-- https://forms.gle/7obQxYHKyCXDJWM46 -->
+* BH26.6 参加登録フォーム → https://forms.gle/Nms1t6ZfAqfSkdV49
   * 参加登録開始： 5/13 (水)
-  * 参加登録締切： 5/31 (日)
+  * 参加登録締切： 6/7 (日)
   * お申込み確認通知のメールが届かない場合は、下記のオーガナイザー宛に連絡下さい。
 
 宿泊料金（1泊2食税込/入湯税250円別）
