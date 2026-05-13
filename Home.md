@@ -16,11 +16,15 @@
 
 ## 開催趣旨
 
-[DBCLS](http://dbcls.rois.ac.jp/) では、ライフサイエンスのデータベース統合についての技術開発を支援・最新技術の情報共有・実務者間での交流を促進するため、これまで15回の[国際版 BioHackathon](http://biohackathon.org/) と16回の国内版バイオハッカソン [BH10.10](https://wiki.lifesciencedb.jp/mw/BH10.10), [BH11.11](https://wiki.lifesciencedb.jp/mw/BH11.11), [BH12.12](https://wiki.lifesciencedb.jp/mw/BH12.12), [BH13.13](https://wiki.lifesciencedb.jp/mw/BH13.13), [BH14.14](https://wiki.lifesciencedb.jp/mw/BH14.14), [BH15.15](https://wiki.lifesciencedb.jp/mw/BH15.15), [BH16.12](https://wiki.lifesciencedb.jp/mw/BH16.12), [BH17.11](https://wiki.lifesciencedb.jp/mw/BH17.11), [BH18.7](https://wiki.lifesciencedb.jp/mw/BH18.7), [BH19.7](https://wiki.lifesciencedb.jp/mw/BH19.7), [BH20.9](https://wiki.lifesciencedb.jp/mw/BH20.9), [BH21.8](https://wiki.lifesciencedb.jp/mw/BH21.8), [BH22.9](https://wiki.lifesciencedb.jp/mw/BH22.9), [BH23.9](https://github.com/dbcls/bh23.9/wiki), [BH24.6](https://github.com/dbcls/bh24.6/wiki), [BH25.7](https://github.com/dbcls/bh25.7/wiki)を開催してまいりました。
+[DBCLS](http://dbcls.rois.ac.jp/)が推進するナショナルライフサイエンスデータベースプロジェクト（NLDP）では、広範な生命医科学データの一体的な登録・集積・提供・標準化を行うデータ基盤を構築し、ライフサイエンスの発展に貢献する日本の中核拠点を整備することを目的としています。
 
-バイオインフォマティクスにおけるデータベースの利活用は目的も手法も多岐にわたります。このため、国内版バイオハッカソンのテーマについては DBCLS や NBDC の統合化推進プログラムで進められている知識グラフによるデータベース統合に限らず、国内の生命情報学系の研究者間で共にディスカッションやソフトウェア開発が促進できるものであれば全てスコープに入ると考えます。また、民間の方からもぜひ、公共データの社内での活用や情報統合の課題、産学連携で開発・利用できそうな研究課題やソフトウェア技術など、バイオ寄りからインフォ寄りまで議論・開発のネタを自由に持ち込んで頂ければと思います。
+国内外で数多くの貴重なデータベースが開発されていますが、AI時代を迎えこれまで以上に多様なデータを一体的に扱うための基盤整備が求められています。このためには、各データベースを提供している研究者や技術者が一堂に会し、意見交換を行いながら共同で研究開発する場を設けることが不可欠です。これにより、各データベースが必要とする機能を洗い出し、データ間の連携を促進するための技術開発を実現できます。
 
-国内版バイオハッカソンは、これからのライフサイエンスを支える技術開発に興味のある方々に自由にご参加いただき、活発な議論と開発を進めて頂くインキュベーションの場となればと考えています。
+このような背景のもとDBCLSでは、ライフサイエンスのデータベース統合についての技術開発を支援・最新技術の情報共有・実務者間での交流を促進するため、これまで15回の[国際版 BioHackathon](http://biohackathon.org/) と16回の国内版バイオハッカソン [BH10.10](https://wiki.lifesciencedb.jp/mw/BH10.10), [BH11.11](https://wiki.lifesciencedb.jp/mw/BH11.11), [BH12.12](https://wiki.lifesciencedb.jp/mw/BH12.12), [BH13.13](https://wiki.lifesciencedb.jp/mw/BH13.13), [BH14.14](https://wiki.lifesciencedb.jp/mw/BH14.14), [BH15.15](https://wiki.lifesciencedb.jp/mw/BH15.15), [BH16.12](https://wiki.lifesciencedb.jp/mw/BH16.12), [BH17.11](https://wiki.lifesciencedb.jp/mw/BH17.11), [BH18.7](https://wiki.lifesciencedb.jp/mw/BH18.7), [BH19.7](https://wiki.lifesciencedb.jp/mw/BH19.7), [BH20.9](https://wiki.lifesciencedb.jp/mw/BH20.9), [BH21.8](https://wiki.lifesciencedb.jp/mw/BH21.8), [BH22.9](https://wiki.lifesciencedb.jp/mw/BH22.9), [BH23.9](https://github.com/dbcls/bh23.9/wiki), [BH24.6](https://github.com/dbcls/bh24.6/wiki), [BH25.7](https://github.com/dbcls/bh25.7/wiki)を開催してまいりました。
+
+バイオインフォマティクスにおけるデータベースの利活用は、その目的や手法ともに多岐にわたります。そのため、本ハッカソンのテーマは、DBCLSやNBDCの統合化推進プログラム（DICP）で進められている「知識グラフによるデータベース統合」や「データベースの開発・運用」に限定されません。国内の生命情報学分野の研究者間でディスカッションやソフトウェア開発を促進できる、幅広い課題を対象としています。また、民間企業との産学連携によるソフトウェア開発や、技術開発のインキュベーション（育成）も継続して推進します。
+
+さらに、現在は文部科学省で検討されている次期NLDPにおける「ナショナルセンター」の必要性も念頭に置いています。DICPや国内のデータベース関連機関との連携を一層深めることで、分野横断的なデータ基盤の強化と、持続的な協働体制の構築を推進する場としての役割を担っていく予定です。国内版バイオハッカソンは、これからのライフサイエンスを支える技術開発に興味のある方々に自由にご参加いただき、活発な議論と開発を進めて頂くインキュベーションの場となればと考えています。
 
 ## 参加申し込み
 
