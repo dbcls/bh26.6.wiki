@@ -13,6 +13,8 @@
   * [アクセス方法](https://www.kijimakogen.jp/access/)
     * 最寄りの城島高原パーク前バス停からホテルまで、徒歩10分かかります。バス停からホテル（0977-22-1163）に連絡すると、送迎車を利用できます
     * 6月29日(月)は、別府駅9:00発会場行きの送迎バスを手配する予定です
+    * [大分空港 -> 別府バス](https://www.oita-airport.jp/access/bus.html)（[時刻表](https://www.oitakotsu.co.jp/bus/airport/disp.php?rosen=01&shubetu=2&period=20260601_20260630)）
+      * K系統大分行きの別府駅最寄りは"別府北浜"停留所です
 
 ## 開催趣旨
 
