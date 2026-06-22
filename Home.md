@@ -12,10 +12,10 @@
 * 会場：[城島高原ホテル](https://www.kijimakogen-hotel.jp/) 風雅の間（〒874-8666 大分県別府市城島高原１２３）
   * [アクセス方法](https://www.kijimakogen.jp/access/)
     * 大分空港 -> 別府
-      * [バスB,K系統](https://www.oita-airport.jp/access/bus.html)（[時刻表](https://www.oitakotsu.co.jp/bus/airport/disp.php?rosen=01&shubetu=2&period=20260601_20260630)）1,600円（IC可）
+      * [バスB,K系統](https://www.oita-airport.jp/access/bus.html)（[時刻表](https://www.oitakotsu.co.jp/bus/airport/disp.php?rosen=01&shubetu=2&period=20260601_20260630)）1,600円（IC可）約50分
         * 注意：K系統-大分行きの別府駅最寄りは"別府北浜"停留所です
     * 別府駅西口 -> 城島高原パーク前
-      * [バス36系統 由布院線](https://kamenoibus.com/scheduled_tt/)（時刻表 [平日](https://kamenoibus.com/scheduled_tt/pdf/202603/36d.pdf), [土日祝](https://kamenoibus.com/scheduled_tt/pdf/202603/36e.pdf)）650円（IC可）
+      * [バス36系統 由布院線](https://kamenoibus.com/scheduled_tt/)（時刻表 [平日](https://kamenoibus.com/scheduled_tt/pdf/202603/36d.pdf), [土日祝](https://kamenoibus.com/scheduled_tt/pdf/202603/36e.pdf)）650円（IC可）約30分
       * 最寄りの城島高原パーク前バス停からホテルまで、徒歩10分かかります。バス停からホテル（0977-22-1163）に連絡すると、送迎車を利用できます
     * 6月29日(月)は、別府駅9:00発会場行きの送迎バスを手配しています
       * 集合場所は[別府駅西口側、歯科前付近](https://maps.app.goo.gl/7yTdBB3khohu7wAh8)です
