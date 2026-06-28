@@ -115,7 +115,7 @@
 
 会期中に検討するテーマです。自由に追記・編集して頂ければと思います。
 
-* 自己紹介ページ → <!-- [https://bit.ly/bh25-7-intro](https://bit.ly/bh25-7-intro) -->
+* [自己紹介ページ](https://docs.google.com/presentation/d/1LCIvZFh640yK4G63uH0VEny5RAITcP1LaO9hwzvyBoc/edit?slide=id.p#slide=id.p)
 * 課題出しページ → <!-- [https://bit.ly/bh25-7-plan](https://bit.ly/bh25-7-plan) -->
 * 成果報告ページ → <!-- [https://bit.ly/bh25-7-wrapup](https://bit.ly/bh25-7-wrapup) -->
 
